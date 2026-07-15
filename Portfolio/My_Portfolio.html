@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio - Maliwan Rodsomrit</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+    line-height: 1.7;
+    color: #222;
+  }
+  h1 { font-size: 2.2rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.5rem; margin-top: 2rem; border-bottom: 2px solid #ddd; padding-bottom: 0.25rem; }
+  h3 { font-size: 1.2rem; margin-top: 1.5rem; color: #444; }
+  h4 { font-size: 1.05rem; margin-top: 1rem; }
+  h5 { font-size: 0.95rem; color: #666; }
+  h6 { font-size: 0.85rem; color: #888; text-transform: uppercase; letter-spacing: 0.05em; }
+  img.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 1rem 0;
+  }
+  ul, ol { padding-left: 1.5rem; }
+  a { color: #185fa5; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .social-links a {
+    display: inline-block;
+    margin-right: 1rem;
+    font-weight: bold;
+  }
+  nav {
+    margin: 1rem 0;
+    font-size: 0.95rem;
+  }
+  nav a {
+    margin-right: 0.25rem;
+  }
+  section {
+    margin-bottom: 1.5rem;
+  }
+  footer {
+    margin-top: 2rem;
+    border-top: 2px solid #ddd;
+    padding-top: 1rem;
+  }
+</style>
+</head>
+<body>
+
+  <!-- header: ส่วนหัวของหน้า รวมชื่อ, ตำแหน่ง, รูปโปรไฟล์ -->
+  <header>
+    <!-- h1: ชื่อตัวเองให้เด่นที่สุด -->
+    <h1>Maliwan Rodsomrit</h1>
+    <h2>Site Engineer &mdash; MEP &amp; Construction Coordination</h2>
+
+    <!-- img: รูปโปรไฟล์ / Avatar (ต้องมี src และ alt) -->
+    <img class="avatar" src="profile-photo.jpg" alt="รูปโปรไฟล์ของ Maliwan Rodsomrit">
+
+    <!-- p: ไบโอแนะนำตัวสั้นๆ สโลแกนประจำใจ หรือคติพจน์ -->
+    <p>
+      วิศวกรเครื่องกลที่คลุกคลีกับงานประสานงาน MEP หน้างานก่อสร้างมา 3 ปี
+      กำลังต่อยอดทักษะสายซอฟต์แวร์ผ่านคอร์ส JSD Boot Camp
+      เชื่อในระบบที่มั่นคง ปลอดภัย และยั่งยืนในระยะยาว
+    </p>
+  </header>
+
+  <!-- nav: เมนูลัดไปหัวข้อต่างๆ ในหน้าเดียวกัน -->
+  <nav>
+    <a href="#about">เกี่ยวกับฉัน</a> |
+    <a href="#skills">ทักษะ</a> |
+    <a href="#education">การศึกษา</a> |
+    <a href="#contact">ติดต่อ</a>
+  </nav>
+
+  <!-- main: เนื้อหาหลักของหน้า มีได้แค่ 1 อันต่อหน้า -->
+  <main>
+
+    <!-- section: หัวข้อประวัติส่วนตัว -->
+    <section id="about">
+      <h3>เกี่ยวกับฉัน</h3>
+      <p>
+        ประสบการณ์ตรงในการนำทีมโฟร์แมนและผู้รับเหมาช่วงหลายฝ่าย
+        ให้งานติดตั้งเดินหน้าตามแผน พร้อมพื้นฐานด้านอิเล็กทรอนิกส์
+        และความสนใจในเทคโนโลยีที่ยั่งยืน
+      </p>
+    </section>
+
+    <!-- section: รวมทักษะและสิ่งที่อยากเรียนรู้เพิ่ม -->
+    <section id="skills">
+      <!-- h3 + ul: ลิสต์สิ่งที่ไม่ต้องเรียงลำดับ เช่น สกิลที่ถนัด -->
+      <h3>ทักษะที่ถนัด</h3>
+      <ul>
+        <li>AutoCAD, Navisworks, Revit, SketchUp</li>
+        <li>MEP Coordination (AC, SAN, FP)</li>
+        <li>JavaScript, React.js, Node.js, MongoDB</li>
+        <li>Agile / Scrum Framework</li>
+        <li>PCB Assembly (SMT, THT)</li>
+      </ul>
+
+      <!-- h3 + ul: ภาษาโปรแกรมที่อยากเรียน / งานอดิเรก -->
+      <h3>สิ่งที่อยากเรียนรู้เพิ่ม</h3>
+      <ul>
+        <li>Express.js และ SQL ขั้นสูง</li>
+        <li>Cybersecurity สำหรับระบบ IoE</li>
+        <li>Cloud Deployment เบื้องต้น</li>
+      </ul>
+    </section>
+
+    <!-- section: ลำดับการศึกษา -->
+    <section id="education">
+      <!-- h3 + ol: ลิสต์สิ่งที่ต้องเรียงลำดับ เช่น Top 3 หรือลำดับการศึกษา -->
+      <h3>ลำดับการศึกษา</h3>
+      <ol>
+        <li>Junior Software Developer (JSD) - Generation Thailand, 2026 (กำลังศึกษา)</li>
+        <li>B.Eng. Mechanical Engineering - KMUTNB, 2021</li>
+        <li>Vocational Certificate - Thai-German Pre-Engineering School, 2016</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- footer: ส่วนท้ายของหน้า รวมลิงก์ social media -->
+  <footer id="contact">
+    <h3>ติดต่อ / ผลงาน</h3>
+    <div class="social-links">
+      <a href="#" target="_blank">GitHub</a>
+      <a href="#" target="_blank">Instagram</a>
+      <a href="#" target="_blank">Facebook</a>
+      <a href="mailto:mali.rodsomrit@gmail.com">Email</a>
+    </div>
+  </footer>
+
+</body>
+</html>
