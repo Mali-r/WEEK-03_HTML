@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+</head>
+<body>
+    <h1>MyMon</h1>
+    <p>Welcome to MyMon! Please fill out the form below to register for an account.</p>    
+    <form action="/api/order" method="get">
+        <label 
+            >Username:
+            <input type="text" name="username" id="username" placeholder="Enter your username" required/>
+        </label>
+    <p>
+        <label 
+            >Password:
+            <input type="password" name="password" id="password" placeholder="Enter your password" required/>
+        </label>
+    </p>
+    <p>
+        <label 
+            >email:
+            <input type="email" name="email" id="email" placeholder="Enter your email" required/>
+        </label>
+    </p>
+        <h3>Menu</h3>
+        
+        <label>
+            mon 100g
+            <input type="radio" name="menu" value="mon 100g" checked/>
+        </label>
+
+        <label>
+            mon 200g
+            <input type="radio" name="menu" value="mon 200g" />
+        </label>
+
+        <label>
+            mon 250g
+            <input type="radio" name="menu" value="mon 250g" />
+        </label>
+        
+        <br />
+        <h3>Side & Drink</h3>
+        <label>
+            side
+            <input type="checkbox" name="side" value="side"/>
+        </label>
+
+        <label>
+            drink
+            <input type="checkbox" name="drink" value="drink"/>
+        </label>
+
+            <label>
+            chopsticks
+            <input type="checkbox" name="chopsticks" value="chopsticks"/>
+        </label>
+        <br />
+        <br />
+        <button type="submit">Register & Order</button>
+    </form>
+
+</body>
+</html>
